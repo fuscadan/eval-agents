@@ -1,0 +1,4 @@
+{"input":{"case_id":"example_01","seed_transaction_id":"16247457","seed_timestamp":"2015-06-17 10:03:00","window_start":"2013-06-17 10:03:00","trigger_label":"FRAUD_TYPE_1"},"expected_output":{"is_fraud":true},"output":null}
+{"input":{"case_id":"example_02","seed_transaction_id":"10751648","seed_timestamp":"2012-02-18 16:57:00","window_start":"2010-02-18 16:57:00","trigger_label":"QA_SAMPLE"},"expected_output":{"is_fraud":true},"output":null}
+{"input":{"case_id":"example_03","seed_transaction_id":"16438591","seed_timestamp":"2015-07-28 06:33:00","window_start":"2013-07-28 06:33:00","trigger_label":"LAW_ENFORCEMENT_REFERRAL"},"expected_output":{"is_fraud":false},"output":null}
+{"input":{"case_id":"example_04","seed_transaction_id":"17476304","seed_timestamp":"2016-03-07 00:01:00","window_start":"2014-03-07 00:01:00","trigger_label":"QA_SAMPLE"},"expected_output":{"is_fraud":false},"output":null}
